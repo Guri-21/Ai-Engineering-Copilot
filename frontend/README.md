@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 AI Engineering Copilot
 
-## Getting Started
+A production-grade, serverless Next.js application designed to act as an AI-powered system architect and DevOps observability dashboard. Built with the **Vercel AI SDK** and **OpenAI (GPT-4o)**, this platform serves as a modern tool for answering system design queries and parsing dense log analytics.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-15+-black?style=for-the-badge&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-black?style=for-the-badge&logo=vercel)
 
+---
+
+## 🔥 Key Features
+
+- **System Design Copilot**: An interactive streaming AI chat interface hooked natively into GPT-4o for answering architectural queries (Microservices, DB modeling, scalability).
+- **Graceful Fallback Mode**: Generates a simulated AI character-by-character "mock streaming" fallback text if OpenAI API rate limits are hit or the key is omitted.
+- **Log Anomaly Analyzer**: A drag-and-drop vector semantic search interface simulated to diagnose raw `.log` or `.txt` bytes and automatically extract root causes of cluster or pod failures.
+- **DevOps Mesh Dashboard**: A purely glassmorphic command center providing mock insights into node latencies, database connections, and real-time infrastructure metrics.
+- **Premium Silicon Valley UI**: Built atop `framer-motion` and Tailwind CSS 4 to highlight dark-mode glowing nodes and active-state animations.
+
+## 💻 Tech Stack
+
+- **Framework**: [Next.js (App Router)](https://nextjs.org/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS (Glassmorphism & Radial Mesh Grid)](https://tailwindcss.com/)
+- **Animation**: [Framer Motion](https://www.framer.com/motion/)
+- **AI Integration**: [Vercel AI SDK](https://sdk.vercel.ai/docs) natively connected through heavily customized Serverless API routes (`/api/chat`, `/api/logs`).
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+---
+
+## 🚀 Quick Start (Local Development)
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Guri-21/Ai-Engineering-Copilot.git
+cd Ai-Engineering-Copilot
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies
+Ensure you are using Node.js v18+.
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Add Environment Variables
+*(Optional)* Add an OpenAI API key to unlock real GPT-4o intelligence. If left blank, the UI gracefully downgrades to a simulated streaming model.
+Create a `.env.local` file at the root:
+```env
+OPENAI_API_KEY=your_real_key_here
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Run the Dev Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) inside your browser.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## ⚡ 1-Click Deployment to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This repository drops the traditional Docker-Compose backend entirely in favor of an API-centric Next.js Monolith, meaning it deploys flawlessly on Serverless Edges.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Create a free account on [Vercel](https://vercel.com/new).
+2. Click **Import Repository** and select your GitHub fork.
+3. Keep the default settings (Next.js config will automatically apply).
+4. Expand the **Environment Variables** menu and paste `OPENAI_API_KEY`.
+5. Hit **Deploy**. 
 
-## Deploy on Vercel
+*You will have a live URL within 60 seconds.*
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👤 Author
+**Gurnoor Singh**
+
+Built as a high-impact infrastructure observability and LLM capability demonstrator.
