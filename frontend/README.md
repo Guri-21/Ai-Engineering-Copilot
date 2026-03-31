@@ -72,6 +72,6 @@ This repository drops the traditional Docker-Compose backend entirely in favor o
 ---
 
 ## 👤 Author
-**Gurnoor Singh**
+**Gurnoor Partap Singh Bhogal**
 
 Built as a high-impact infrastructure observability and LLM capability demonstrator.
